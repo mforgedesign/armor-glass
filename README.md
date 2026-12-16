@@ -1,5 +1,7 @@
 # Armor Glass · Community
 
+[Historical builds · Histórico de versões](HISTORY.md)
+
 Translucent player armor for Fabric and custom player models.
 
 Veja a skin ou o modelo CPM através da armadura.
